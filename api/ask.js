@@ -9,3 +9,4 @@ export default async function handler(req, res) {
   });
   return res.status(r.status).json(await r.json());
 }
+
